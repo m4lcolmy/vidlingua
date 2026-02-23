@@ -1,0 +1,5 @@
+{
+  "name": "VidLingua",
+  "description": "Offline, WebGPU-accelerated video language learning application with interactive subtitles.",
+  "requestFramePermissions": []
+}
